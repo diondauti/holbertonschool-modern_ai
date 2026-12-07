@@ -21,14 +21,17 @@ no labels to learn from.
 
 ## Tasks
 
-| File               | Function         | Description                                                  |
-| ------------------ | ---------------- | ------------------------------------------------------------ |
-| `0-standardize.py` | `Standardize(X)` | Rescales every feature to zero mean and unit variance        |
+| File               | Function                                   | Description                                                      |
+| ------------------ | ------------------------------------------ | ---------------------------------------------------------------- |
+| `0-standardize.py` | `Standardize(X)`                           | Rescales every feature to zero mean and unit variance            |
+| `1-pca.py`         | `Apply_PCA(X, n_components, random_state)` | Projects the data onto its principal components, returns the PCA |
 
 ## Usage
 
-Each task has a matching `N-main.py` that exercises it:
+Each task has one or more matching `N-main*.py` scripts that exercise
+it:
 
 ```bash
 ./0-main.py
+./1-main_1.py
 ```
