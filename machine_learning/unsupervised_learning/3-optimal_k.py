@@ -10,10 +10,11 @@ def optimal_k(X, max_clusters, random_state):
     """
     Evaluates K-Means clustering quality across numbers of clusters.
 
-    A K-Means model is fitted for every number of clusters from 2 up to
-    max_clusters. Its inertia, the sum of squared distances from each
-    sample to its centroid, feeds the elbow method, and its silhouette
-    score measures how cohesive and well separated the clusters are.
+    A K-Means model is fitted for every number of clusters between 2
+    and max_clusters, inclusive. Its inertia, the sum of squared
+    distances between each sample and its centroid, feeds the elbow
+    method, and its silhouette score measures how cohesive and well
+    separated the clusters are.
 
     Args:
         X: numpy.ndarray of shape (n_samples, n_features) containing
