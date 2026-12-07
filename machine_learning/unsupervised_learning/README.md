@@ -27,6 +27,7 @@ no labels to learn from.
 | `1-pca.py`         | `Apply_PCA(X, n_components, random_state)` | Projects the data onto its principal components, returns the PCA |
 | `2-k_means.py`     | `K_Means(X, n_clusters, random_state)`     | Fits a K-Means model that groups the samples into clusters       |
 | `3-optimal_k.py`   | `optimal_k(X, max_clusters, random_state)` | Scores each k from 2 up by inertia and silhouette to pick the k  |
+| `4-agglomerative.py` | `Agglomerative_Clustering(X, n_clusters, ...)` | Ward-linkage hierarchical clustering, optionally after PCA |
 
 ## Usage
 
