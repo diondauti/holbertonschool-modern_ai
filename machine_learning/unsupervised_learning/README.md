@@ -25,6 +25,7 @@ no labels to learn from.
 | ------------------ | ------------------------------------------ | ---------------------------------------------------------------- |
 | `0-standardize.py` | `Standardize(X)`                           | Rescales every feature to zero mean and unit variance            |
 | `1-pca.py`         | `Apply_PCA(X, n_components, random_state)` | Projects the data onto its principal components, returns the PCA |
+| `2-k_means.py`     | `K_Means(X, n_clusters, random_state)`     | Fits a K-Means model that groups the samples into clusters       |
 
 ## Usage
 
